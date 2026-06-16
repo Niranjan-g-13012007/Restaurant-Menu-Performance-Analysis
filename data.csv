@@ -1,0 +1,501 @@
+item_name,category,price,cost,quantity_sold,date
+Ice Cream,Desserts,4.5,1.2,15,2025-08-07
+Steak,Main Course,25.0,12.0,7,2025-08-22
+Brownie,Desserts,5.0,1.5,11,2025-07-19
+Hot Dog,Fast Food,5.5,2.0,8,2025-09-21
+Cake,Desserts,6.0,2.0,2,2026-04-01
+Pasta,Main Course,14.0,4.5,6,2025-10-31
+Steak,Main Course,25.0,12.0,1,2026-03-02
+Cola,Beverages,2.0,0.5,12,2026-04-02
+Fries,Fast Food,4.0,1.0,10,2025-10-27
+Salad,Main Course,9.0,3.0,15,2025-06-12
+Salad,Main Course,9.0,3.0,3,2026-02-23
+Ice Cream,Desserts,4.5,1.2,9,2025-10-06
+Milkshake,Beverages,5.0,1.5,14,2025-12-20
+Cola,Beverages,2.0,0.5,2,2026-03-28
+Salad,Main Course,9.0,3.0,7,2026-01-11
+Brownie,Desserts,5.0,1.5,14,2025-07-12
+Pasta,Main Course,14.0,4.5,8,2025-04-24
+Coffee,Beverages,3.5,0.8,10,2026-01-07
+Cola,Beverages,2.0,0.5,18,2025-11-26
+Pasta,Main Course,14.0,4.5,10,2026-01-17
+Brownie,Desserts,5.0,1.5,8,2025-11-23
+Steak,Main Course,25.0,12.0,8,2025-11-21
+Steak,Main Course,25.0,12.0,18,2025-06-14
+Pasta,Main Course,14.0,4.5,13,2025-06-02
+Fries,Fast Food,4.0,1.0,13,2025-06-26
+Fries,Fast Food,4.0,1.0,9,2026-04-01
+Hot Dog,Fast Food,5.5,2.0,8,2025-06-24
+Brownie,Desserts,5.0,1.5,17,2025-10-02
+Ice Cream,Desserts,4.5,1.2,5,2025-12-09
+Cola,Beverages,2.0,0.5,7,2025-11-09
+Grilled Chicken,Main Course,16.0,6.0,2,2025-05-25
+Salad,Main Course,9.0,3.0,5,2025-07-30
+Grilled Chicken,Main Course,16.0,6.0,3,2025-12-05
+Fries,Fast Food,4.0,1.0,14,2025-08-31
+Burger,Fast Food,8.5,3.0,14,2026-04-16
+Ice Cream,Desserts,4.5,1.2,15,2025-05-07
+Coffee,Beverages,3.5,0.8,13,2025-10-18
+Brownie,Desserts,5.0,1.5,17,2025-06-13
+Hot Dog,Fast Food,5.5,2.0,4,2025-11-30
+Fries,Fast Food,4.0,1.0,7,2025-12-15
+Brownie,Desserts,5.0,1.5,4,2025-05-05
+Salad,Main Course,9.0,3.0,19,2025-07-17
+Pasta,Main Course,14.0,4.5,10,2025-06-06
+Cola,Beverages,2.0,0.5,6,2026-01-31
+Grilled Chicken,Main Course,16.0,6.0,12,2026-03-28
+Coffee,Beverages,3.5,0.8,11,2025-08-28
+Tea,Beverages,2.5,0.5,7,2025-10-29
+Burger,Fast Food,8.5,3.0,13,2025-12-11
+Brownie,Desserts,5.0,1.5,6,2025-09-06
+Cola,Beverages,2.0,0.5,1,2026-02-23
+Milkshake,Beverages,5.0,1.5,15,2026-03-03
+Milkshake,Beverages,5.0,1.5,9,2025-10-19
+Pizza,Fast Food,12.0,4.0,17,2025-06-13
+Pasta,Main Course,14.0,4.5,7,2025-08-13
+Burger,Fast Food,8.5,3.0,17,2025-10-26
+Pizza,Fast Food,12.0,4.0,2,2025-11-28
+Tea,Beverages,2.5,0.5,5,2025-12-02
+Burger,Fast Food,8.5,3.0,19,2025-08-26
+Cola,Beverages,2.0,0.5,12,2025-11-26
+Pasta,Main Course,14.0,4.5,4,2025-11-11
+Salad,Main Course,9.0,3.0,17,2026-01-02
+Milkshake,Beverages,5.0,1.5,5,2025-07-29
+Coffee,Beverages,3.5,0.8,11,2025-12-18
+Steak,Main Course,25.0,12.0,9,2025-08-24
+Cake,Desserts,6.0,2.0,16,2026-04-06
+Brownie,Desserts,5.0,1.5,4,2026-04-03
+Brownie,Desserts,5.0,1.5,19,2025-09-17
+Salad,Main Course,9.0,3.0,9,2025-08-28
+Cake,Desserts,6.0,2.0,8,2025-08-29
+Ice Cream,Desserts,4.5,1.2,18,2025-09-20
+Cake,Desserts,6.0,2.0,10,2025-07-30
+Cake,Desserts,6.0,2.0,16,2025-06-21
+Pizza,Fast Food,12.0,4.0,1,2026-02-20
+Milkshake,Beverages,5.0,1.5,5,2025-05-29
+Salad,Main Course,9.0,3.0,9,2025-12-11
+Brownie,Desserts,5.0,1.5,16,2025-11-16
+Cake,Desserts,6.0,2.0,1,2025-08-16
+Ice Cream,Desserts,4.5,1.2,8,2025-08-04
+Pasta,Main Course,14.0,4.5,3,2025-08-12
+Cola,Beverages,2.0,0.5,3,2025-09-22
+Pizza,Fast Food,12.0,4.0,14,2026-03-26
+Coffee,Beverages,3.5,0.8,3,2025-11-16
+Burger,Fast Food,8.5,3.0,4,2025-09-30
+Steak,Main Course,25.0,12.0,14,2026-01-24
+Grilled Chicken,Main Course,16.0,6.0,8,2025-09-04
+Ice Cream,Desserts,4.5,1.2,1,2025-10-15
+Salad,Main Course,9.0,3.0,19,2025-05-14
+Coffee,Beverages,3.5,0.8,6,2025-12-08
+Fries,Fast Food,4.0,1.0,8,2026-01-30
+Cake,Desserts,6.0,2.0,1,2026-01-31
+Ice Cream,Desserts,4.5,1.2,5,2026-03-05
+Salad,Main Course,9.0,3.0,4,2025-05-27
+Steak,Main Course,25.0,12.0,17,2025-10-11
+Pasta,Main Course,14.0,4.5,14,2025-04-28
+Ice Cream,Desserts,4.5,1.2,5,2026-01-27
+Burger,Fast Food,8.5,3.0,14,2025-10-20
+Brownie,Desserts,5.0,1.5,1,2025-08-16
+Ice Cream,Desserts,4.5,1.2,1,2026-01-03
+Cake,Desserts,6.0,2.0,10,2025-12-01
+Coffee,Beverages,3.5,0.8,3,2026-04-17
+Milkshake,Beverages,5.0,1.5,18,2026-02-04
+Cake,Desserts,6.0,2.0,2,2025-08-27
+Cake,Desserts,6.0,2.0,2,2026-01-20
+Steak,Main Course,25.0,12.0,9,2026-02-15
+Milkshake,Beverages,5.0,1.5,7,2025-10-09
+Cake,Desserts,6.0,2.0,3,2026-02-22
+Hot Dog,Fast Food,5.5,2.0,13,2026-03-04
+Tea,Beverages,2.5,0.5,4,2025-10-12
+Steak,Main Course,25.0,12.0,8,2025-09-11
+Salad,Main Course,9.0,3.0,15,2025-07-23
+Coffee,Beverages,3.5,0.8,19,2025-09-22
+Tea,Beverages,2.5,0.5,17,2025-10-19
+Coffee,Beverages,3.5,0.8,15,2025-06-15
+Ice Cream,Desserts,4.5,1.2,1,2026-01-11
+Hot Dog,Fast Food,5.5,2.0,12,2025-08-08
+Fries,Fast Food,4.0,1.0,4,2026-01-09
+Hot Dog,Fast Food,5.5,2.0,15,2026-04-12
+Ice Cream,Desserts,4.5,1.2,18,2025-08-24
+Coffee,Beverages,3.5,0.8,19,2025-09-14
+Salad,Main Course,9.0,3.0,19,2025-07-23
+Tea,Beverages,2.5,0.5,5,2025-08-17
+Tea,Beverages,2.5,0.5,9,2025-08-29
+Coffee,Beverages,3.5,0.8,1,2025-12-17
+Milkshake,Beverages,5.0,1.5,16,2025-07-20
+Steak,Main Course,25.0,12.0,1,2026-01-19
+Fries,Fast Food,4.0,1.0,5,2026-01-25
+Fries,Fast Food,4.0,1.0,3,2025-07-07
+Milkshake,Beverages,5.0,1.5,19,2025-07-17
+Burger,Fast Food,8.5,3.0,14,2025-11-28
+Fries,Fast Food,4.0,1.0,17,2025-07-25
+Coffee,Beverages,3.5,0.8,5,2025-11-12
+Pasta,Main Course,14.0,4.5,16,2026-03-29
+Ice Cream,Desserts,4.5,1.2,5,2025-05-15
+Coffee,Beverages,3.5,0.8,5,2025-07-31
+Milkshake,Beverages,5.0,1.5,10,2025-12-28
+Cake,Desserts,6.0,2.0,1,2026-03-13
+Hot Dog,Fast Food,5.5,2.0,16,2026-01-27
+Salad,Main Course,9.0,3.0,2,2025-09-29
+Cake,Desserts,6.0,2.0,3,2025-05-25
+Burger,Fast Food,8.5,3.0,19,2025-08-01
+Salad,Main Course,9.0,3.0,1,2025-10-07
+Tea,Beverages,2.5,0.5,12,2026-02-01
+Hot Dog,Fast Food,5.5,2.0,14,2025-12-31
+Cake,Desserts,6.0,2.0,3,2025-11-23
+Pizza,Fast Food,12.0,4.0,8,2025-07-24
+Coffee,Beverages,3.5,0.8,2,2025-08-15
+Fries,Fast Food,4.0,1.0,4,2026-03-02
+Pizza,Fast Food,12.0,4.0,13,2025-07-06
+Hot Dog,Fast Food,5.5,2.0,4,2025-11-25
+Burger,Fast Food,8.5,3.0,4,2026-04-14
+Hot Dog,Fast Food,5.5,2.0,3,2025-10-16
+Cake,Desserts,6.0,2.0,17,2025-07-27
+Salad,Main Course,9.0,3.0,5,2026-01-15
+Fries,Fast Food,4.0,1.0,13,2026-01-26
+Fries,Fast Food,4.0,1.0,9,2026-02-02
+Burger,Fast Food,8.5,3.0,16,2025-11-25
+Cola,Beverages,2.0,0.5,19,2025-10-16
+Grilled Chicken,Main Course,16.0,6.0,9,2025-07-07
+Fries,Fast Food,4.0,1.0,14,2025-12-01
+Grilled Chicken,Main Course,16.0,6.0,19,2025-09-13
+Burger,Fast Food,8.5,3.0,3,2025-05-17
+Salad,Main Course,9.0,3.0,4,2025-06-14
+Ice Cream,Desserts,4.5,1.2,7,2025-08-09
+Pizza,Fast Food,12.0,4.0,7,2025-12-01
+Cola,Beverages,2.0,0.5,3,2025-11-23
+Fries,Fast Food,4.0,1.0,11,2025-09-15
+Ice Cream,Desserts,4.5,1.2,10,2025-12-31
+Tea,Beverages,2.5,0.5,14,2025-09-10
+Pasta,Main Course,14.0,4.5,9,2026-01-30
+Coffee,Beverages,3.5,0.8,5,2025-05-21
+Pizza,Fast Food,12.0,4.0,19,2025-09-05
+Steak,Main Course,25.0,12.0,1,2026-03-30
+Steak,Main Course,25.0,12.0,7,2025-11-25
+Hot Dog,Fast Food,5.5,2.0,4,2025-07-01
+Salad,Main Course,9.0,3.0,19,2026-04-21
+Tea,Beverages,2.5,0.5,10,2026-04-03
+Brownie,Desserts,5.0,1.5,3,2025-10-12
+Pizza,Fast Food,12.0,4.0,8,2026-03-05
+Ice Cream,Desserts,4.5,1.2,7,2025-04-23
+Ice Cream,Desserts,4.5,1.2,17,2026-02-28
+Pizza,Fast Food,12.0,4.0,6,2025-06-19
+Steak,Main Course,25.0,12.0,13,2026-03-05
+Ice Cream,Desserts,4.5,1.2,16,2025-11-21
+Ice Cream,Desserts,4.5,1.2,4,2025-12-05
+Ice Cream,Desserts,4.5,1.2,18,2025-06-08
+Burger,Fast Food,8.5,3.0,14,2025-09-12
+Ice Cream,Desserts,4.5,1.2,3,2025-09-13
+Ice Cream,Desserts,4.5,1.2,11,2025-05-04
+Milkshake,Beverages,5.0,1.5,16,2026-04-15
+Grilled Chicken,Main Course,16.0,6.0,8,2025-08-22
+Grilled Chicken,Main Course,16.0,6.0,8,2025-10-25
+Pasta,Main Course,14.0,4.5,5,2025-06-02
+Grilled Chicken,Main Course,16.0,6.0,17,2025-11-09
+Burger,Fast Food,8.5,3.0,13,2025-11-28
+Steak,Main Course,25.0,12.0,13,2025-06-07
+Ice Cream,Desserts,4.5,1.2,6,2025-07-13
+Ice Cream,Desserts,4.5,1.2,15,2025-05-02
+Pasta,Main Course,14.0,4.5,18,2025-12-29
+Burger,Fast Food,8.5,3.0,1,2025-06-26
+Milkshake,Beverages,5.0,1.5,15,2025-10-16
+Ice Cream,Desserts,4.5,1.2,17,2025-07-29
+Fries,Fast Food,4.0,1.0,1,2026-02-27
+Milkshake,Beverages,5.0,1.5,17,2025-11-05
+Ice Cream,Desserts,4.5,1.2,6,2026-01-06
+Fries,Fast Food,4.0,1.0,5,2025-06-14
+Pizza,Fast Food,12.0,4.0,10,2025-07-14
+Burger,Fast Food,8.5,3.0,14,2025-04-23
+Ice Cream,Desserts,4.5,1.2,13,2026-01-07
+Cola,Beverages,2.0,0.5,17,2026-02-04
+Milkshake,Beverages,5.0,1.5,8,2025-05-31
+Coffee,Beverages,3.5,0.8,2,2025-08-18
+Brownie,Desserts,5.0,1.5,18,2026-01-15
+Pizza,Fast Food,12.0,4.0,12,2025-11-30
+Ice Cream,Desserts,4.5,1.2,17,2025-08-12
+Brownie,Desserts,5.0,1.5,15,2025-12-07
+Pizza,Fast Food,12.0,4.0,2,2025-07-06
+Brownie,Desserts,5.0,1.5,6,2025-10-31
+Pasta,Main Course,14.0,4.5,6,2026-02-22
+Coffee,Beverages,3.5,0.8,15,2026-04-04
+Brownie,Desserts,5.0,1.5,2,2026-02-24
+Pizza,Fast Food,12.0,4.0,1,2026-03-23
+Pasta,Main Course,14.0,4.5,10,2025-06-12
+Burger,Fast Food,8.5,3.0,4,2025-09-07
+Steak,Main Course,25.0,12.0,10,2026-01-20
+Grilled Chicken,Main Course,16.0,6.0,5,2025-05-26
+Cola,Beverages,2.0,0.5,2,2025-11-13
+Tea,Beverages,2.5,0.5,11,2025-12-18
+Brownie,Desserts,5.0,1.5,15,2025-12-27
+Brownie,Desserts,5.0,1.5,16,2025-07-26
+Cake,Desserts,6.0,2.0,16,2025-04-30
+Grilled Chicken,Main Course,16.0,6.0,4,2025-10-23
+Fries,Fast Food,4.0,1.0,3,2025-09-24
+Hot Dog,Fast Food,5.5,2.0,18,2025-06-22
+Tea,Beverages,2.5,0.5,19,2026-01-24
+Pizza,Fast Food,12.0,4.0,10,2026-03-05
+Cola,Beverages,2.0,0.5,6,2025-04-23
+Burger,Fast Food,8.5,3.0,12,2026-04-03
+Coffee,Beverages,3.5,0.8,17,2025-07-09
+Cola,Beverages,2.0,0.5,9,2026-01-29
+Fries,Fast Food,4.0,1.0,15,2025-06-17
+Tea,Beverages,2.5,0.5,16,2025-06-22
+Pizza,Fast Food,12.0,4.0,4,2026-01-04
+Steak,Main Course,25.0,12.0,3,2025-12-31
+Salad,Main Course,9.0,3.0,15,2025-08-27
+Pasta,Main Course,14.0,4.5,14,2025-05-20
+Cake,Desserts,6.0,2.0,2,2026-04-22
+Coffee,Beverages,3.5,0.8,19,2025-04-29
+Brownie,Desserts,5.0,1.5,14,2026-04-20
+Ice Cream,Desserts,4.5,1.2,18,2026-02-10
+Brownie,Desserts,5.0,1.5,15,2025-10-31
+Fries,Fast Food,4.0,1.0,5,2025-05-20
+Tea,Beverages,2.5,0.5,17,2025-12-09
+Coffee,Beverages,3.5,0.8,12,2025-05-17
+Burger,Fast Food,8.5,3.0,4,2025-06-28
+Burger,Fast Food,8.5,3.0,18,2025-08-11
+Salad,Main Course,9.0,3.0,2,2025-08-11
+Grilled Chicken,Main Course,16.0,6.0,17,2025-12-14
+Cake,Desserts,6.0,2.0,9,2025-08-01
+Milkshake,Beverages,5.0,1.5,2,2026-03-03
+Pizza,Fast Food,12.0,4.0,5,2026-02-05
+Pizza,Fast Food,12.0,4.0,6,2025-07-01
+Cake,Desserts,6.0,2.0,11,2026-03-06
+Tea,Beverages,2.5,0.5,9,2025-12-25
+Brownie,Desserts,5.0,1.5,8,2025-12-07
+Grilled Chicken,Main Course,16.0,6.0,6,2026-03-10
+Grilled Chicken,Main Course,16.0,6.0,11,2025-04-26
+Cake,Desserts,6.0,2.0,17,2025-07-25
+Pasta,Main Course,14.0,4.5,19,2025-06-23
+Pizza,Fast Food,12.0,4.0,15,2025-11-11
+Pasta,Main Course,14.0,4.5,19,2025-10-12
+Steak,Main Course,25.0,12.0,6,2025-08-18
+Salad,Main Course,9.0,3.0,1,2025-05-12
+Hot Dog,Fast Food,5.5,2.0,15,2025-04-23
+Coffee,Beverages,3.5,0.8,6,2026-02-09
+Tea,Beverages,2.5,0.5,4,2026-03-21
+Brownie,Desserts,5.0,1.5,1,2025-10-17
+Pasta,Main Course,14.0,4.5,5,2025-09-07
+Pasta,Main Course,14.0,4.5,13,2025-10-07
+Milkshake,Beverages,5.0,1.5,1,2026-03-07
+Burger,Fast Food,8.5,3.0,17,2026-01-12
+Brownie,Desserts,5.0,1.5,6,2025-07-25
+Ice Cream,Desserts,4.5,1.2,5,2026-03-06
+Grilled Chicken,Main Course,16.0,6.0,18,2026-03-22
+Hot Dog,Fast Food,5.5,2.0,11,2025-09-06
+Milkshake,Beverages,5.0,1.5,3,2025-05-27
+Hot Dog,Fast Food,5.5,2.0,8,2026-01-14
+Burger,Fast Food,8.5,3.0,14,2026-03-04
+Tea,Beverages,2.5,0.5,5,2025-04-27
+Brownie,Desserts,5.0,1.5,14,2025-06-23
+Steak,Main Course,25.0,12.0,13,2025-06-03
+Pizza,Fast Food,12.0,4.0,8,2026-03-16
+Cake,Desserts,6.0,2.0,19,2025-08-25
+Cola,Beverages,2.0,0.5,15,2025-09-22
+Burger,Fast Food,8.5,3.0,15,2026-02-25
+Grilled Chicken,Main Course,16.0,6.0,19,2025-05-31
+Cake,Desserts,6.0,2.0,6,2025-06-28
+Brownie,Desserts,5.0,1.5,8,2025-06-03
+Grilled Chicken,Main Course,16.0,6.0,15,2025-08-11
+Burger,Fast Food,8.5,3.0,7,2025-09-26
+Cola,Beverages,2.0,0.5,1,2026-02-05
+Milkshake,Beverages,5.0,1.5,2,2025-05-02
+Fries,Fast Food,4.0,1.0,10,2026-04-10
+Coffee,Beverages,3.5,0.8,13,2025-09-28
+Ice Cream,Desserts,4.5,1.2,15,2025-09-26
+Steak,Main Course,25.0,12.0,15,2026-03-12
+Steak,Main Course,25.0,12.0,2,2025-07-26
+Brownie,Desserts,5.0,1.5,4,2026-02-08
+Tea,Beverages,2.5,0.5,5,2025-09-17
+Cake,Desserts,6.0,2.0,10,2026-04-17
+Coffee,Beverages,3.5,0.8,8,2025-05-15
+Cake,Desserts,6.0,2.0,14,2026-04-20
+Pasta,Main Course,14.0,4.5,13,2025-08-04
+Coffee,Beverages,3.5,0.8,1,2025-08-11
+Grilled Chicken,Main Course,16.0,6.0,11,2026-04-13
+Grilled Chicken,Main Course,16.0,6.0,5,2026-02-09
+Salad,Main Course,9.0,3.0,10,2025-07-23
+Cake,Desserts,6.0,2.0,9,2025-06-12
+Pizza,Fast Food,12.0,4.0,8,2026-02-13
+Tea,Beverages,2.5,0.5,1,2026-02-18
+Burger,Fast Food,8.5,3.0,14,2025-10-21
+Ice Cream,Desserts,4.5,1.2,1,2026-03-07
+Tea,Beverages,2.5,0.5,19,2025-09-18
+Ice Cream,Desserts,4.5,1.2,9,2025-11-10
+Steak,Main Course,25.0,12.0,9,2026-02-07
+Ice Cream,Desserts,4.5,1.2,11,2026-02-10
+Tea,Beverages,2.5,0.5,18,2026-04-04
+Hot Dog,Fast Food,5.5,2.0,11,2026-04-21
+Brownie,Desserts,5.0,1.5,7,2025-10-19
+Cola,Beverages,2.0,0.5,1,2025-10-16
+Fries,Fast Food,4.0,1.0,11,2025-09-19
+Milkshake,Beverages,5.0,1.5,18,2025-06-10
+Ice Cream,Desserts,4.5,1.2,9,2025-10-16
+Pasta,Main Course,14.0,4.5,8,2025-06-10
+Ice Cream,Desserts,4.5,1.2,13,2025-11-23
+Brownie,Desserts,5.0,1.5,19,2026-03-06
+Pasta,Main Course,14.0,4.5,17,2026-02-02
+Grilled Chicken,Main Course,16.0,6.0,19,2025-05-10
+Pizza,Fast Food,12.0,4.0,19,2025-10-14
+Coffee,Beverages,3.5,0.8,17,2025-08-14
+Coffee,Beverages,3.5,0.8,19,2026-03-07
+Steak,Main Course,25.0,12.0,8,2025-06-16
+Brownie,Desserts,5.0,1.5,10,2025-10-01
+Steak,Main Course,25.0,12.0,18,2026-04-06
+Steak,Main Course,25.0,12.0,3,2026-01-02
+Hot Dog,Fast Food,5.5,2.0,15,2025-12-07
+Brownie,Desserts,5.0,1.5,1,2025-07-23
+Cake,Desserts,6.0,2.0,3,2025-07-27
+Pasta,Main Course,14.0,4.5,14,2025-10-04
+Cola,Beverages,2.0,0.5,14,2025-12-01
+Cake,Desserts,6.0,2.0,7,2026-03-18
+Ice Cream,Desserts,4.5,1.2,19,2025-08-12
+Fries,Fast Food,4.0,1.0,4,2026-02-01
+Pasta,Main Course,14.0,4.5,2,2026-02-19
+Hot Dog,Fast Food,5.5,2.0,11,2025-12-12
+Cake,Desserts,6.0,2.0,3,2025-08-19
+Grilled Chicken,Main Course,16.0,6.0,5,2026-02-09
+Milkshake,Beverages,5.0,1.5,9,2025-12-04
+Hot Dog,Fast Food,5.5,2.0,3,2026-03-30
+Grilled Chicken,Main Course,16.0,6.0,17,2025-11-10
+Milkshake,Beverages,5.0,1.5,14,2025-11-23
+Grilled Chicken,Main Course,16.0,6.0,17,2025-08-15
+Pizza,Fast Food,12.0,4.0,9,2025-06-01
+Cola,Beverages,2.0,0.5,7,2025-11-09
+Coffee,Beverages,3.5,0.8,11,2025-04-26
+Coffee,Beverages,3.5,0.8,13,2025-07-29
+Ice Cream,Desserts,4.5,1.2,11,2026-03-14
+Milkshake,Beverages,5.0,1.5,10,2026-04-13
+Pizza,Fast Food,12.0,4.0,2,2025-05-09
+Burger,Fast Food,8.5,3.0,6,2025-07-07
+Ice Cream,Desserts,4.5,1.2,10,2026-03-30
+Fries,Fast Food,4.0,1.0,6,2025-11-27
+Pasta,Main Course,14.0,4.5,12,2025-12-15
+Burger,Fast Food,8.5,3.0,7,2025-10-12
+Pizza,Fast Food,12.0,4.0,14,2025-06-25
+Milkshake,Beverages,5.0,1.5,11,2025-11-01
+Ice Cream,Desserts,4.5,1.2,4,2026-01-29
+Burger,Fast Food,8.5,3.0,11,2026-02-12
+Ice Cream,Desserts,4.5,1.2,7,2025-12-10
+Cake,Desserts,6.0,2.0,2,2025-06-16
+Cake,Desserts,6.0,2.0,5,2026-02-28
+Pizza,Fast Food,12.0,4.0,4,2025-12-17
+Salad,Main Course,9.0,3.0,3,2025-12-22
+Ice Cream,Desserts,4.5,1.2,13,2025-11-09
+Coffee,Beverages,3.5,0.8,9,2025-11-09
+Steak,Main Course,25.0,12.0,1,2025-11-25
+Fries,Fast Food,4.0,1.0,8,2025-06-03
+Fries,Fast Food,4.0,1.0,3,2025-08-31
+Cola,Beverages,2.0,0.5,12,2025-10-11
+Cake,Desserts,6.0,2.0,6,2026-04-11
+Salad,Main Course,9.0,3.0,5,2025-06-05
+Brownie,Desserts,5.0,1.5,17,2025-05-09
+Cola,Beverages,2.0,0.5,17,2026-02-19
+Pasta,Main Course,14.0,4.5,16,2025-11-24
+Brownie,Desserts,5.0,1.5,17,2025-11-23
+Pizza,Fast Food,12.0,4.0,16,2025-11-06
+Steak,Main Course,25.0,12.0,18,2025-07-20
+Salad,Main Course,9.0,3.0,9,2026-04-22
+Tea,Beverages,2.5,0.5,10,2025-05-08
+Ice Cream,Desserts,4.5,1.2,7,2026-01-17
+Ice Cream,Desserts,4.5,1.2,7,2025-09-06
+Cake,Desserts,6.0,2.0,18,2025-12-01
+Milkshake,Beverages,5.0,1.5,7,2025-08-03
+Pizza,Fast Food,12.0,4.0,3,2025-08-08
+Steak,Main Course,25.0,12.0,2,2025-08-31
+Fries,Fast Food,4.0,1.0,8,2025-10-22
+Brownie,Desserts,5.0,1.5,15,2025-04-26
+Pizza,Fast Food,12.0,4.0,13,2025-11-18
+Hot Dog,Fast Food,5.5,2.0,13,2025-08-08
+Coffee,Beverages,3.5,0.8,3,2025-10-09
+Coffee,Beverages,3.5,0.8,13,2025-09-10
+Milkshake,Beverages,5.0,1.5,3,2025-05-31
+Milkshake,Beverages,5.0,1.5,17,2026-03-06
+Hot Dog,Fast Food,5.5,2.0,16,2025-12-14
+Ice Cream,Desserts,4.5,1.2,10,2026-04-16
+Steak,Main Course,25.0,12.0,1,2025-10-16
+Ice Cream,Desserts,4.5,1.2,14,2025-09-27
+Milkshake,Beverages,5.0,1.5,18,2026-02-09
+Hot Dog,Fast Food,5.5,2.0,1,2025-07-04
+Ice Cream,Desserts,4.5,1.2,4,2025-09-09
+Cake,Desserts,6.0,2.0,5,2025-06-22
+Fries,Fast Food,4.0,1.0,6,2026-02-11
+Salad,Main Course,9.0,3.0,14,2026-04-01
+Cake,Desserts,6.0,2.0,13,2025-12-04
+Fries,Fast Food,4.0,1.0,4,2025-06-20
+Grilled Chicken,Main Course,16.0,6.0,19,2026-03-18
+Cake,Desserts,6.0,2.0,9,2025-12-19
+Tea,Beverages,2.5,0.5,6,2025-04-27
+Pizza,Fast Food,12.0,4.0,15,2025-11-23
+Burger,Fast Food,8.5,3.0,3,2025-05-12
+Cola,Beverages,2.0,0.5,10,2025-10-17
+Coffee,Beverages,3.5,0.8,17,2025-11-24
+Brownie,Desserts,5.0,1.5,6,2026-01-16
+Steak,Main Course,25.0,12.0,15,2025-07-20
+Hot Dog,Fast Food,5.5,2.0,14,2026-04-14
+Tea,Beverages,2.5,0.5,9,2026-03-11
+Ice Cream,Desserts,4.5,1.2,9,2025-11-03
+Pizza,Fast Food,12.0,4.0,12,2025-10-09
+Fries,Fast Food,4.0,1.0,8,2025-05-17
+Fries,Fast Food,4.0,1.0,2,2025-08-24
+Cake,Desserts,6.0,2.0,8,2025-12-29
+Hot Dog,Fast Food,5.5,2.0,18,2025-05-29
+Grilled Chicken,Main Course,16.0,6.0,13,2026-01-31
+Burger,Fast Food,8.5,3.0,17,2025-08-14
+Steak,Main Course,25.0,12.0,19,2025-10-25
+Cake,Desserts,6.0,2.0,8,2026-04-04
+Burger,Fast Food,8.5,3.0,1,2026-01-09
+Salad,Main Course,9.0,3.0,16,2025-10-07
+Steak,Main Course,25.0,12.0,16,2025-10-08
+Fries,Fast Food,4.0,1.0,13,2026-04-02
+Pizza,Fast Food,12.0,4.0,4,2025-10-30
+Cake,Desserts,6.0,2.0,7,2025-09-02
+Ice Cream,Desserts,4.5,1.2,19,2025-05-23
+Cake,Desserts,6.0,2.0,10,2025-09-29
+Ice Cream,Desserts,4.5,1.2,7,2025-07-13
+Pasta,Main Course,14.0,4.5,14,2025-07-08
+Hot Dog,Fast Food,5.5,2.0,7,2025-12-02
+Pizza,Fast Food,12.0,4.0,17,2025-12-11
+Hot Dog,Fast Food,5.5,2.0,2,2025-10-27
+Grilled Chicken,Main Course,16.0,6.0,13,2025-10-02
+Pasta,Main Course,14.0,4.5,19,2025-07-05
+Hot Dog,Fast Food,5.5,2.0,2,2026-03-07
+Grilled Chicken,Main Course,16.0,6.0,15,2025-11-30
+Burger,Fast Food,8.5,3.0,4,2026-04-09
+Pasta,Main Course,14.0,4.5,4,2025-11-27
+Steak,Main Course,25.0,12.0,12,2025-11-01
+Coffee,Beverages,3.5,0.8,18,2026-02-22
+Milkshake,Beverages,5.0,1.5,15,2026-02-01
+Grilled Chicken,Main Course,16.0,6.0,3,2025-04-29
+Fries,Fast Food,4.0,1.0,1,2025-09-03
+Brownie,Desserts,5.0,1.5,19,2025-06-19
+Cake,Desserts,6.0,2.0,2,2025-12-04
+Hot Dog,Fast Food,5.5,2.0,17,2025-07-30
+Burger,Fast Food,8.5,3.0,7,2026-01-18
+Ice Cream,Desserts,4.5,1.2,11,2026-02-04
+Tea,Beverages,2.5,0.5,14,2025-07-15
+Tea,Beverages,2.5,0.5,3,2026-03-25
+Milkshake,Beverages,5.0,1.5,15,2026-04-14
+Cake,Desserts,6.0,2.0,19,2026-01-04
+Milkshake,Beverages,5.0,1.5,6,2025-05-07
+Cola,Beverages,2.0,0.5,3,2026-03-08
+Burger,Fast Food,8.5,3.0,12,2026-01-21
+Brownie,Desserts,5.0,1.5,8,2025-06-21
+Cola,Beverages,2.0,0.5,17,2025-07-24
+Hot Dog,Fast Food,5.5,2.0,15,2025-05-19
+Coffee,Beverages,3.5,0.8,7,2026-04-06
+Grilled Chicken,Main Course,16.0,6.0,3,2025-06-07
+Ice Cream,Desserts,4.5,1.2,14,2026-01-20
+Milkshake,Beverages,5.0,1.5,4,2025-05-01
+Milkshake,Beverages,5.0,1.5,2,2026-04-01
+Salad,Main Course,9.0,3.0,13,2025-11-17
+Steak,Main Course,25.0,12.0,18,2026-03-08
+Coffee,Beverages,3.5,0.8,15,2025-07-26
+Milkshake,Beverages,5.0,1.5,11,2026-02-17
+Burger,Fast Food,8.5,3.0,6,2026-01-14
+Tea,Beverages,2.5,0.5,9,2025-07-07
+Pizza,Fast Food,12.0,4.0,15,2025-07-11
+Coffee,Beverages,3.5,0.8,1,2025-11-10
+Grilled Chicken,Main Course,16.0,6.0,18,2026-04-10
+Cola,Beverages,2.0,0.5,1,2025-12-11
+Pizza,Fast Food,12.0,4.0,1,2025-07-08
